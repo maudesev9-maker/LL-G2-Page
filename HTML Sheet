@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head><title>Lifelabs Webpage</title>
+    <link rel="stylesheet" href="Website.css"><style>
+        p { text-align: left; font-family:Calibri; color: rgb(25, 25, 55); font-size: x-large;}
+    </style></head>
+    <body>
+        <h1 class="Boxed">Lifelabs IPBA Webpage</h1>
+<br>
+<br>
+<br>
+<br>
+<br>
+        <p class="Introduction.text">Welcome! This is the IPBA Webpage of Group 2 Lifelabs.
+        This is where we will compile our topics that we researched during our Lifelabs subject.    
+        </p>
+        <br>
+        <p>Below is our topics on our selected TLE learning areas in Lifelabs.</p>
+        <img src="https://cdn.elearningindustry.com/wp-content/uploads/2021/09/5-Benefits-Of-Educational-Technology.png" alt="ICT in Education" width="400" height="175">
+    </body>
+</html> 
